@@ -1,0 +1,16 @@
+# Program 4: Display grade
+
+marks = int(input("Enter your marks: "))
+
+if 90 <= marks <= 100:
+    grade = "A"
+elif 75 <= marks <= 89:
+    grade = "B"
+elif 50 <= marks <= 74:
+    grade = "C"
+elif 0 <= marks < 50:
+    grade = "F"
+else:
+    grade = "Invalid marks"
+
+print("Your grade is:", grade)
